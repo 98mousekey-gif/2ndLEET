@@ -13,4 +13,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/98mousekey-gif/2ndLEET/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/98mousekey-gif/2ndLEET/tree/main/0013-roman-to-integer/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/98mousekey-gif/2ndLEET/tree/main/0013-roman-to-integer/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/98mousekey-gif/2ndLEET/tree/main/0013-roman-to-integer/) | Easy |
 <!---LeetCode Topics End-->
